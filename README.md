@@ -26,6 +26,7 @@ Then allowed time without a heartbeat is:
 expected_gap = 60 × (3 + 1) = 240 seconds
 ```
 Because missing 3 heartbeats means the 4th expected heartbeat is when an alert triggers. For Example:
+
 Last successful heartbeat = 10:02
 Expected next = 10:03
 Service doesn't send until 10:06 which meana gap = 4 minutes
